@@ -23,7 +23,7 @@ You can keep track of your child's height, weight, BMI, Memories, Doctor Consult
 Most of your child’s vaccinations are completed between birth and 6 years. Many vaccines are given more than once, at different ages, and in combinations. This means that you’ll need to keep a careful record of your child's shots
 As per WHO 2022 data, 45% of under-five mortality occurs due to under nutrition.
 
-### What happens if child is underweight?
+### What happens if child is underweight or overweight?
 * Decreased immunity
 * More chances of getting infection
 * Delayed development
@@ -34,10 +34,7 @@ As per WHO 2022 data, 45% of under-five mortality occurs due to under nutrition.
 
 It’s a vicious circle: Weak girl becomes a weak adolescent> a week women> a week mother> will deliver a week child.
 
-### What happens if child is overweight?
-* More risk for childhood diabetes
-* More risk for non-communicable disease like hypertension, Diabetes mellitus , stroke and hyper-cholestrolemia 
-* Depression is very common during adolescent phase
+
 
 
 

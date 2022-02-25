@@ -16,11 +16,11 @@ This is an ongoing project by a team of  Computer Engineering undergraduates of 
 
 ***
 The BabyCare  App was founded with the aim of educating parents about their children's growth and development.
-This app will inform parents about the normal growth pattern of children aged 0 to 6 years.
+This app will inform parents about the normal growth pattern of children aged 0 to 5 years.
 You can keep track of your child's height, weight, BMI, Memories, Doctor Consultant, and vaccination schedule, and you can detect early if there is a delay in development.
 
 ## Motivation
-Most of your child’s vaccinations are completed between birth and 6 years. Many vaccines are given more than once, at different ages, and in combinations. This means that you’ll need to keep a careful record of your child's shots
+Most of your child’s vaccinations are completed between birth and 5 years. Many vaccines are given more than once, at different ages, and in combinations. This means that you’ll need to keep a careful record of your child's shots
 As per WHO 2022 data, 45% of under-five mortality occurs due to under nutrition.
 
 ### What happens if child is underweight or overweight?

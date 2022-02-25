@@ -8,7 +8,7 @@ This is an ongoing project by a team of  Computer Engineering undergraduates of 
 
 ***
 
-* E/14/012 Ahmed R.
+* E/14/012 Ahmedh J.R.
 * E/18/115 Gowsigan A.
 * E/18/168 Karan R. 
 
